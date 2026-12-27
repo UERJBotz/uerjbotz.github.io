@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <!-- Sem rota do portal (#/...), a porta de entrada e o site. -->
+    <script>
+      // Publicado so existe o portal: nao ha site para onde ir.
+      if ('nuvem' !== 'nuvem' && !location.hash.startsWith('#/')) location.replace('/home.html' + location.hash)
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content" />
+    <title>UERJBOTZ - Portal</title>
+    <link rel="icon" type="image/png" href="/portal/icone-uerjbotz-aba.png" />
+    <script type="module" crossorigin src="/portal/assets/index-X5a_fmY2.js"></script>
+    <link rel="stylesheet" crossorigin href="/portal/assets/index-DkhRhyl1.css">
+  </head>
+  <body>
+    <div id="raiz"></div>
+  </body>
+</html>
