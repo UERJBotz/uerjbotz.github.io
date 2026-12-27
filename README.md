@@ -50,7 +50,7 @@ Windows, com o arquivo vazio ou só com `{}`:
   "mcpServers": {
     "portal-uerjbotz": {
       "command": "cmd",
-      "args": ["/c", "npx", "-y", "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.3.0"]
+      "args": ["/c", "npx", "-y", "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.4.0"]
     }
   }
 }
@@ -63,7 +63,7 @@ macOS:
   "mcpServers": {
     "portal-uerjbotz": {
       "command": "npx",
-      "args": ["-y", "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.3.0"]
+      "args": ["-y", "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.4.0"]
     }
   }
 }
@@ -119,7 +119,7 @@ Uma versão que funcione pela internet está anotada como ideia para o futuro, a
 [versao.txt](https://uerjbotz.github.io/mcp/versao.txt) e reabra o programa. **Remover:** apague o item
 `portal-uerjbotz` da configuração.
 
-Versão atual: `0.3.0`.
+Versão atual: `0.4.0`.
 
 ## Sobre este repositório
 
