@@ -20,6 +20,9 @@ a peça que liga a IA ao portal.
 
 Vale para Claude, Claude Code, Codex e outros programas que aceitem MCP.
 
+**Atalho:** no [portal](https://uerjbotz.github.io/portal/), o botão **Editar com IA**, acima do seu nome, já copia o
+pedido do passo 1. Depois que você entra pela IA, o botão some naquele navegador.
+
 **Passo 1.** Copie o pedido abaixo e cole na sua IA, em uma parte dela que rode comandos no computador: no app do
 Claude é a aba **Code**; o Claude Code e o Codex também servem. A conversa comum não consegue instalar.
 
@@ -47,7 +50,7 @@ Windows, com o arquivo vazio ou só com `{}`:
   "mcpServers": {
     "portal-uerjbotz": {
       "command": "cmd",
-      "args": ["/c", "npx", "-y", "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.2.0"]
+      "args": ["/c", "npx", "-y", "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.3.0"]
     }
   }
 }
@@ -60,7 +63,7 @@ macOS:
   "mcpServers": {
     "portal-uerjbotz": {
       "command": "npx",
-      "args": ["-y", "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.2.0"]
+      "args": ["-y", "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.3.0"]
     }
   }
 }
@@ -116,7 +119,7 @@ Uma versão que funcione pela internet está anotada como ideia para o futuro, a
 [versao.txt](https://uerjbotz.github.io/mcp/versao.txt) e reabra o programa. **Remover:** apague o item
 `portal-uerjbotz` da configuração.
 
-Versão atual: `0.2.0`.
+Versão atual: `0.3.0`.
 
 ## Sobre este repositório
 
