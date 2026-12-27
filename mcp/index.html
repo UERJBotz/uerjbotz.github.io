@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portal pela sua IA · UERJBOTZ</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Teachers:wght@600;700&display=swap"
+    />
+    <style>
+      body {
+        margin: 0;
+        background: #f2f3f4;
+        color: #2d2926;
+        font:
+          1rem/1.6 Roboto,
+          sans-serif;
+      }
+      header {
+        background: #2d2926;
+        border-bottom: 6px solid #da291c;
+      }
+      header div,
+      main {
+        max-width: 44rem;
+        margin: 0 auto;
+        padding: 1.5rem 1.25rem;
+      }
+      header img {
+        width: min(16rem, 70%);
+        display: block;
+        padding: 0.5rem 0;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: Teachers, Roboto, sans-serif;
+        line-height: 1.25;
+      }
+      h2 {
+        margin-top: 2.5rem;
+        border-left: 6px solid #da291c;
+        padding-left: 0.75rem;
+      }
+      a {
+        color: #b31b1b;
+      }
+      pre {
+        background: #2d2926;
+        color: #f2f3f4;
+        padding: 1rem;
+        border-radius: 6px;
+        overflow-x: auto;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        font-size: 0.9rem;
+      }
+      code {
+        font-family: Consolas, monospace;
+        overflow-wrap: anywhere;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        padding: 0.5rem;
+        border-bottom: 1px solid #2d292640;
+      }
+      details {
+        margin-top: 1rem;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div><img src="logo.png" alt="UERJBOTZ, Equipe de Robótica da UERJ" /></div>
+    </header>
+    <main>
+      <h1>Use o portal da equipe pela sua IA</h1>
+      <p>
+        Você pede em uma conversa, por exemplo “cria uma tarefa para revisar o chassi até sexta”, e a IA faz no
+        <a href="https://uerjbotz.github.io/portal/">portal</a>. Ela entra com a sua conta Google e só faz o que você já
+        pode fazer lá.
+      </p>
+      <p>
+        <strong>Antes de começar:</strong> é preciso ter acesso ao portal (hoje, Capitão Geral, Vice e Capitania). Este
+        programa é um <em>MCP</em>, a peça que liga a IA ao portal.
+      </p>
+
+      <h2>1. Se você tem um app de IA instalado no computador</h2>
+      <p>Vale para Claude, Claude Code, Codex e outros programas que aceitem MCP.</p>
+      <p>
+        <strong>Passo 1.</strong> Copie o pedido abaixo e cole na sua IA, em uma parte dela que rode comandos no
+        computador: no app do Claude é a aba <strong>Code</strong>; o Claude Code e o Codex também servem. A conversa
+        comum não consegue instalar.
+      </p>
+      <pre>
+Instale o MCP do portal da UERJBOTZ seguindo as instruções de https://uerjbotz.github.io/mcp/ (parte "Para a IA que vai instalar").</pre>
+      <details>
+        <summary>Se a sua IA disser que não consegue instalar</summary>
+        <ol>
+          <li>Instale o Node.js (versão 22 ou mais nova) pelo site <a href="https://nodejs.org">nodejs.org</a>.</li>
+          <li>No app do Claude, abra Configurações &gt; Desenvolvedor &gt; Editar configuração.</li>
+          <li>Cole o trecho do seu sistema, salve e siga o passo 2.</li>
+        </ol>
+        <p>Windows, com o arquivo vazio ou só com <code>{}</code>:</p>
+        <pre>
+{
+  "mcpServers": {
+    "portal-uerjbotz": { "command": "cmd", "args": ["/c", "npx", "-y", "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.2.0"] }
+  }
+}</pre>
+        <p>macOS:</p>
+        <pre>
+{
+  "mcpServers": {
+    "portal-uerjbotz": { "command": "npx", "args": ["-y", "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.2.0"] }
+  }
+}</pre>
+        <p>
+          <strong>Se o arquivo já tiver conteúdo</strong>, não cole um segundo bloco <code>{ }</code>: o arquivo deixa
+          de funcionar. Coloque só a parte <code>"mcpServers": { ... }</code> dentro das chaves que já existem, separada
+          por vírgula. Se já houver <code>mcpServers</code>, acrescente apenas o item
+          <code>"portal-uerjbotz"</code> dentro dele. Na dúvida, peça para alguém de computação.
+        </p>
+      </details>
+      <p>
+        <strong>Passo 2.</strong> Autorize o que ela pedir para instalar. Depois, feche o programa por completo (no
+        Windows, clique com o botão direito no ícone perto do relógio e escolha <strong>Sair</strong>) e abra de novo.
+      </p>
+      <p>
+        <strong>Passo 3.</strong> Peça “entre no portal”. O Google abre no navegador: entre com a sua conta cadastrada
+        na equipe. Isso é feito uma vez só.
+      </p>
+
+      <h3>O que dá para pedir</h3>
+      <ul>
+        <li>Criar, editar, mover, comentar e excluir tarefas.</li>
+        <li>Criar páginas e escrever nelas, no seu Início e nas áreas que você pode editar.</li>
+        <li>Guardar links favoritos no seu Início.</li>
+        <li>Ver e mudar eventos, nas agendas em que o portal grava.</li>
+        <li>Consultar membros, áreas, projetos e disponibilidade.</li>
+      </ul>
+      <p>Mudar membros, áreas e projetos não dá: eles vêm da planilha da equipe.</p>
+
+      <details>
+        <summary>Para a IA que vai instalar</summary>
+        <p>Instale para o usuário atual e peça a autorização dele antes de instalar qualquer programa.</p>
+        <ol>
+          <li>
+            Confira <code>node -v</code>. Precisa ser 22 ou mais novo (<a href="https://nodejs.org">nodejs.org</a>).
+          </li>
+          <li>
+            Registre um servidor MCP local (stdio) chamado <code>portal-uerjbotz</code>. Não apague o que já existir na
+            configuração.
+          </li>
+        </ol>
+        <p>No Windows:</p>
+        <pre>
+{ "mcpServers": { "portal-uerjbotz": { "command": "cmd", "args": ["/c", "npx", "-y", "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.2.0"] } } }</pre>
+        <p>No macOS e no Linux:</p>
+        <pre>
+{ "mcpServers": { "portal-uerjbotz": { "command": "npx", "args": ["-y", "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.2.0"] } } }</pre>
+        <p>Em programas com comando próprio (no macOS e no Linux, sem o <code>cmd /c</code>):</p>
+        <pre>
+claude mcp add --scope user portal-uerjbotz -- cmd /c npx -y "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.2.0"</pre>
+        <pre>
+codex mcp add portal-uerjbotz -- cmd /c npx -y "https://uerjbotz.github.io/mcp/portal-mcp.tgz?v=0.2.0"</pre>
+        <p>
+          No Claude Desktop (conversa e aba Code), abra o arquivo por Configurações &gt; Desenvolvedor &gt; Editar
+          configuração. A versão da loja da Microsoft guarda esse arquivo em outra pasta, então não o crie à mão. Se não
+          conseguir chegar ao arquivo, mostre ao usuário o trecho para ele colar.
+        </p>
+        <p>
+          Depois de registrar, <strong>confira a configuração</strong>: os argumentos precisam ser exatamente
+          <code>/c</code> (só no Windows), <code>npx</code>, <code>-y</code> e o endereço. Alguns terminais, como o Git
+          Bash, trocam <code>/c</code> por <code>C:/</code>. Se isso acontecer, corrija no arquivo.
+        </p>
+        <p>Depois, peça para o usuário fechar e abrir o programa e dizer “entre no portal”.</p>
+      </details>
+
+      <h2>2. Se você usa a IA pelo navegador ou pelo celular</h2>
+      <p>
+        <strong>Ainda não dá.</strong> O Claude e o ChatGPT abertos no navegador não conseguem rodar um programa no seu
+        computador, e este MCP precisa disso.
+      </p>
+      <p>Enquanto isso, há duas saídas:</p>
+      <ul>
+        <li>instalar no computador o app de uma IA que aceite MCP e seguir a parte 1; ou</li>
+        <li>
+          usar o <a href="https://uerjbotz.github.io/portal/">portal</a> direto, que funciona no navegador e no celular.
+        </li>
+      </ul>
+      <p>Uma versão que funcione pela internet está anotada como ideia para o futuro, ainda sem data.</p>
+
+      <h2>Se algo não der certo</h2>
+      <table>
+        <tr>
+          <th>O que acontece</th>
+          <th>O que fazer</th>
+        </tr>
+        <tr>
+          <td>A IA diz que não tem as ferramentas do portal</td>
+          <td>
+            Feche o programa por completo e abra de novo. Na primeira vez o download pode demorar: tente mais uma.
+          </td>
+        </tr>
+        <tr>
+          <td>“Ninguém entrou ainda”</td>
+          <td>Peça “entre no portal”.</td>
+        </tr>
+        <tr>
+          <td>“Não está na lista de acesso”</td>
+          <td>Fale com a capitania e confira se entrou com o e-mail certo.</td>
+        </tr>
+        <tr>
+          <td>“A porta 5173 está ocupada”</td>
+          <td>Feche o portal que estiver rodando no computador e tente de novo.</td>
+        </tr>
+        <tr>
+          <td>A mudança não aparece</td>
+          <td>Atualize o portal (tecla F5).</td>
+        </tr>
+        <tr>
+          <td>A IA avisa que há versão nova</td>
+          <td>Peça “atualize o MCP do portal” e reabra o programa.</td>
+        </tr>
+      </table>
+
+      <h2>Cuidados</h2>
+      <ul>
+        <li>Confira antes de aprovar uma exclusão. Tarefa e comentário apagados não voltam.</li>
+        <li>O que a IA lê, inclusive nomes de membros, passa pela empresa dona dela.</li>
+        <li>O login fica na pasta <code>.portal-uerjbotz</code> do seu usuário. Não envie esse arquivo a ninguém.</li>
+        <li>Em computador compartilhado, peça “saia do portal” ao terminar.</li>
+      </ul>
+
+      <h2>Atualizar ou remover</h2>
+      <p>
+        <strong>Atualizar:</strong> na configuração, troque o número depois de <code>?v=</code> pelo de
+        <a href="versao.txt">versao.txt</a> e reabra o programa. <strong>Remover:</strong> apague o item
+        <code>portal-uerjbotz</code> da configuração.
+      </p>
+      <p>Versão atual: 0.2.0.</p>
+    </main>
+  </body>
+</html>
