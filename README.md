@@ -116,7 +116,7 @@ Uma versão que funcione pela internet está anotada como ideia para o futuro, a
 [versao.txt](https://uerjbotz.github.io/mcp/versao.txt) e reabra o programa. **Remover:** apague o item
 `portal-uerjbotz` da configuração.
 
-Versão atual: **VERSAO**.
+Versão atual: `0.2.0`.
 
 ## Sobre este repositório
 
